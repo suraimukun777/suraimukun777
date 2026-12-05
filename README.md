@@ -6,4 +6,4 @@
   - [RemoDeck](https://apps.apple.com/jp/app/remodeck/id6761890907)：スマホをPCのトラックパッド・キーボードにするアプリ（Flutter、Mac版は Swift）
   - [Kanverta](https://apps.apple.com/jp/app/kanverta/id6760293947)：160以上の通貨に対応した換算アプリ（SwiftUI）
 
-使っている技術：Python, PyTorch, FastAPI, LangGraph, PostgreSQL, TypeScript, React, Flutter, Swift, Kubernetes
+使っている技術：Python, PyTorch, Flutter (Dart), Swift / SwiftUI, WebSocket
