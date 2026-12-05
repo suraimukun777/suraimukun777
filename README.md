@@ -4,6 +4,6 @@
 - **実務**：2025年3月〜2026年11月、生成AIを使った法人向けサービスの開発（アルバイト・リモート）。画面・サーバー・AIの処理（LangGraph）まで担当しました。
 - **個人開発**：App Store で公開しているアプリ
   - [RemoDeck](https://apps.apple.com/jp/app/remodeck/id6761890907)：スマホをPCのトラックパッド・キーボードにするアプリ（Flutter、Mac版は Swift）
-  - [Kanverta](https://apps.apple.com/jp/app/kanverta/id6760293947)：160以上の通貨に対応した換算アプリ（SwiftUI）
+  - [Kanverta](https://apps.apple.com/jp/app/kanverta/id6760293947)：160以上の通貨に対応した換算アプリ（SwiftUI）／[コード](https://github.com/suraimukun777/kanverta)
 
 使っている技術：Python, PyTorch, Flutter (Dart), Swift / SwiftUI, WebSocket
